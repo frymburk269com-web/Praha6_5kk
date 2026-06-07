@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://praha6.sibo-estate.com/sitemap.xml

@@ -1,0 +1,36 @@
+# =====================================================================
+# Netlify configuration — Praha 6 / Areál Hvězda landing
+# Static site, no build step. Ready for a subdomain (e.g. praha6.sibo-estate.com).
+# =====================================================================
+
+[build]
+  publish = "."
+  # No build command — pure static HTML/CSS/JS.
+  command = ""
+
+# Netlify Forms are auto-detected from the static HTML (data-netlify="true").
+
+# ---- Security headers ------------------------------------------------
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), camera=(), microphone=()"
+
+# ---- Long cache for static assets -----------------------------------
+[[headers]]
+  for = "/assets/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/assets/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

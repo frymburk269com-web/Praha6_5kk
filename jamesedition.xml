@@ -1,122 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   ============================================================================
-  JamesEdition import feed — single listing (Byt 5+1, Areál Hvězda, Praha 6)
-  ============================================================================
-  HOW TO USE
-  1) This file is published with the site, so once deployed it is reachable at:
+  JamesEdition import feed — rebuilt to the official JamesEdition XML schema
+  (root jamesedition_feed v3.0 · adverts/advert category="real estate").
+  Feed URL to paste in JamesEdition → Import listings automatically:
         https://praha6.sibo-estate.com/jamesedition.xml
-     In JamesEdition → "Import listings automatically" → paste THAT URL.
-  2) BASE URL: every image/url below uses https://praha6.sibo-estate.com .
-     If your live domain is different (e.g. the temporary *.netlify.app),
-     find-and-replace that base so JamesEdition can fetch the images.
-  3) Price is given in EUR (international audience). To use CZK instead,
-     change <price>/<currency> to 28999999 / CZK.
-  4) Privacy: <address> contains the exact street. Remove that one line if you
-     prefer to publish only the neighbourhood.
-  5) JamesEdition may expect slightly different tag names — confirm against
-     their feed spec ("Learn more about how to upload listings"); send it over
-     and the mapping can be matched exactly.
+
+  >>> TWO THINGS YOU MUST CHECK (marked TODO below): <<<
+    1) <dealer><id> — your numeric JamesEdition dealer/office ID. Required.
+       If you don't have it, ask support@jamesedition.com or your account
+       manager. With a wrong/placeholder ID the import will be rejected.
+    2) <year> (construction year) and <elevator> — set to best estimates,
+       verify and correct.
+  Images use https://praha6.sibo-estate.com (must stay reachable & unchanged).
   ============================================================================
 -->
-<listings>
-  <listing>
-    <external_id>SIBO-PRAHA6-HVEZDA-5KK</external_id>
-    <url>https://praha6.sibo-estate.com</url>
-    <status>active</status>
-    <language>en</language>
+<jamesedition_feed version="3.0">
+  <feed_information>
+    <reference>sibo-estate-praha6</reference>
+    <title>Sibo Estate — Praha 6</title>
+    <description>Single property feed — Byt 5+1, Areal Hvezda, Praha 6</description>
+    <created>2026-06-12 13:00:00</created>
+    <updated>2026-06-12 13:00:00</updated>
+  </feed_information>
 
-    <category>real-estate</category>
-    <property_type>apartment</property_type>
-    <transaction_type>sale</transaction_type>
+  <dealer>
+    <reference>sibo-estate</reference>
+    <name>L.F.SIBO s.r.o. — Sibo Estate</name>
+    <id>0</id> <!-- TODO: replace 0 with your real JamesEdition dealer ID (integer) -->
+  </dealer>
 
-    <title>Spacious 5-room apartment (5+1), 173 m² — Areál Hvězda, Prague 6</title>
-    <description><![CDATA[A generous 173 m² five-room apartment (Czech layout 5+1) on a single level within Areál Hvězda — a gated, private residence of greenery, calm and security right beside the Hvězda game reserve in Prague 6 – Petřiny.
+  <adverts>
+    <advert reference="SIBO-PRAHA6-HVEZDA-5KK" category="real estate">
+      <preowned>yes</preowned>
+      <type>sale</type>
+      <brand/>
+      <model/>
+      <year>2007</year> <!-- TODO: confirm construction year -->
+      <price_on_request>no</price_on_request>
+      <price currency="EUR">1199999</price>
 
-The home offers a grand living room with dining area, a separate kitchen, three bedrooms, a study, a bathroom and a separate WC. Built with quality, above-standard materials; the character allows you to keep the elegant classic atmosphere or easily adapt the space to a contemporary style.
+      <location>
+        <country>Czech Republic</country>
+        <region>Prague</region>
+        <city>Prague 6 - Petriny</city>
+        <zip>162 00</zip>
+        <address>Planickova 443/5</address>
+        <longitude>14.3349</longitude>
+        <latitude>50.0855</latitude>
+      </location>
 
-Comfort includes a balcony overlooking greenery, a parking space in the underground garage, air-conditioning, a cellar and ample storage. A few steps from Petřiny metro (line A), trams and full amenities; the Hvězda park and Divoká Šárka are minutes away.
+      <headline>Spacious 5-room apartment (5+1), 173 m2 - Areal Hvezda, Prague 6</headline>
+      <description>A generous 173 m2 five-room apartment (Czech layout 5+1) on a single level within Areal Hvezda - a gated, private residence of greenery, calm and security beside the Hvezda game reserve in Prague 6 - Petriny. The home offers a grand living room with dining area, a separate kitchen, three bedrooms, a study, a bathroom and a separate WC, built with quality above-standard materials. Comfort includes a balcony overlooking greenery, a parking space in the underground garage, air-conditioning, a cellar and ample storage. A few steps from Petriny metro (line A), trams and full amenities. Energy performance class E. Presented exclusively by Sibo Estate.</description>
 
-Energy performance class: E. Presented exclusively by Sibo Estate.]]></description>
-
-    <price>1199999</price>
-    <currency>EUR</currency>
-    <price_czk>28999999</price_czk>
-
-    <location>
-      <country>Czech Republic</country>
-      <country_code>CZ</country_code>
-      <region>Prague</region>
-      <city>Prague 6 – Petřiny</city>
-      <postal_code>162 00</postal_code>
-      <!-- Remove the next line to publish neighbourhood only -->
-      <address>Pláníčkova 443/5</address>
-      <latitude>50.0855</latitude>
-      <longitude>14.3349</longitude>
-    </location>
-
-    <details>
+      <real_estate_type>Apartment</real_estate_type>
       <bedrooms>3</bedrooms>
       <bathrooms>1</bathrooms>
-      <living_area>173</living_area>
-      <area_unit>sqm</area_unit>
-      <floor>3</floor>
-      <floors_total>5</floors_total>
-      <parking_spaces>1</parking_spaces>
-      <condition>very good</condition>
-      <construction>brick</construction>
-      <energy_class>E</energy_class>
-    </details>
+      <floors>1</floors>
+      <living_area unit="sqm">173</living_area>
+      <consumption_rating>E</consumption_rating>
+      <emission_rating>E</emission_rating>
 
-    <features>
-      <feature>Balcony</feature>
-      <feature>Underground parking</feature>
-      <feature>Cellar</feature>
-      <feature>Air conditioning</feature>
-      <feature>Separate WC</feature>
-      <feature>Separate kitchen</feature>
-      <feature>Gated community</feature>
-      <feature>Green surroundings</feature>
-      <feature>Parquet floors</feature>
-      <feature>Single-level layout</feature>
-    </features>
+      <amenities>
+        <mountain_view>no</mountain_view>
+        <game_farms>no</game_farms>
+        <tennis_court>no</tennis_court>
+        <ski_property>no</ski_property>
+        <stables>no</stables>
+        <vineyard>no</vineyard>
+        <ocean_front>no</ocean_front>
+        <wine_cellar>yes</wine_cellar>
+        <pool>no</pool>
+        <helipad>no</helipad>
+        <dock>no</dock>
+        <gym>no</gym>
+        <porter_concierge>no</porter_concierge>
+        <new_development>no</new_development>
+        <elevator>yes</elevator> <!-- TODO: confirm building has a lift -->
+      </amenities>
 
-    <images>
-      <image url="https://praha6.sibo-estate.com/assets/images/hero.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/living-1.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/living-2.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/living-3.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/dining-1.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/dining-2.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/kitchen-1.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/kitchen-2.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/bed1-1.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/bed1-2.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/bed2-1.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/bed2-2.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/bed3-1.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/bed3-2.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/study-1.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/study-2.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/bath-1.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/bath-2.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/wc.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/hall-1.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/hall-2.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/corridor.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/balcony-1.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/balcony-2.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/garage.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/floorplan.jpg" />
-      <image url="https://praha6.sibo-estate.com/assets/images/gallery/exterior.jpg" />
-    </images>
+      <media>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/hero.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/living-1.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/living-2.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/living-3.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/dining-1.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/dining-2.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/kitchen-1.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/kitchen-2.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bed1-1.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bed1-2.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bed2-1.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bed2-2.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bed3-1.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bed3-2.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/study-1.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/study-2.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bath-1.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bath-2.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/wc.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/hall-1.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/hall-2.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/corridor.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/balcony-1.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/balcony-2.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/garage.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/floorplan.jpg</image_url></image>
+        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/exterior.jpg</image_url></image>
+      </media>
 
-    <agent>
-      <name>Ing. Igor Salikov</name>
-      <company>L.F.SIBO s.r.o. — Sibo Estate</company>
-      <phone>+420 702 377 090</phone>
-      <email>info@sibo-estate.com</email>
-      <website>https://www.sibo-estate.com</website>
-    </agent>
-  </listing>
-</listings>
+      <contact_person>
+        <name>Ing. Igor Salikov</name>
+        <title>Realitni makler</title>
+        <email>info@sibo-estate.com</email>
+        <phone>+420 702 377 090</phone>
+        <cell>+420 702 377 090</cell>
+        <address>L.F.SIBO s.r.o., Praha</address>
+        <reference>igor-salikov</reference>
+      </contact_person>
+    </advert>
+  </adverts>
+</jamesedition_feed>

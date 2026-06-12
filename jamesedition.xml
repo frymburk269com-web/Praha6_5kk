@@ -4,7 +4,7 @@
   JamesEdition import feed — rebuilt to the official JamesEdition XML schema
   (root jamesedition_feed v3.0 · adverts/advert category="real estate").
   Feed URL to paste in JamesEdition → Import listings automatically:
-        https://praha6.sibo-estate.com/jamesedition.xml
+        https://praha6.netlify.app/jamesedition.xml
 
   >>> TWO THINGS YOU MUST CHECK (marked TODO below): <<<
     1) <dealer><id> — your numeric JamesEdition dealer/office ID. Required.
@@ -12,7 +12,7 @@
        manager. With a wrong/placeholder ID the import will be rejected.
     2) <year> (construction year) and <elevator> — set to best estimates,
        verify and correct.
-  Images use https://praha6.sibo-estate.com (must stay reachable & unchanged).
+  Images use https://praha6.netlify.app (must stay reachable & unchanged).
   ============================================================================
 -->
 <jamesedition_feed version="3.0">
@@ -80,33 +80,33 @@
       </amenities>
 
       <media>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/hero.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/living-1.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/living-2.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/living-3.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/dining-1.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/dining-2.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/kitchen-1.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/kitchen-2.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bed1-1.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bed1-2.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bed2-1.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bed2-2.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bed3-1.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bed3-2.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/study-1.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/study-2.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bath-1.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/bath-2.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/wc.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/hall-1.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/hall-2.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/corridor.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/balcony-1.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/balcony-2.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/garage.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/floorplan.jpg</image_url></image>
-        <image><image_url>https://praha6.sibo-estate.com/assets/images/gallery/exterior.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/hero.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/living-1.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/living-2.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/living-3.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/dining-1.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/dining-2.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/kitchen-1.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/kitchen-2.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/bed1-1.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/bed1-2.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/bed2-1.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/bed2-2.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/bed3-1.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/bed3-2.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/study-1.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/study-2.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/bath-1.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/bath-2.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/wc.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/hall-1.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/hall-2.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/corridor.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/balcony-1.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/balcony-2.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/garage.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/floorplan.jpg</image_url></image>
+        <image><image_url>https://praha6.netlify.app/assets/images/gallery/exterior.jpg</image_url></image>
       </media>
 
       <contact_person>

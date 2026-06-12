@@ -34,7 +34,7 @@ window.I18N = {
       'intro.hl3': 'ložnice + pracovna', 'intro.hl4': 'koupelna + samostatné WC',
       'intro.p1': 'Byt 5+1 o ploše 173 m² se nachází v oblíbeném rezidenčním Areálu Hvězda — uzavřeném soukromém areálu se zelení, klidem a bezpečím přímo nad oborou Hvězda. Celý byt leží v jednom podlaží, což přináší pohodlné každodenní fungování pro celou rodinu.',
       'intro.p2': 'Dispozice nabízí velkorysý obývací pokoj s jídelnou, samostatnou kuchyni, tři ložnice, pracovnu, koupelnu a samostatné WC. Interiér byl realizován z kvalitních a nadstandardních materiálů a jeho charakter umožňuje snadnou úpravu do moderního bydlení podle vkusu nového majitele.',
-      'intro.p3': 'Ke komfortu patří balkon s výhledem do zeleně, parkování v podzemní garáži, klimatizace, sklep a dostatek úložného prostoru. Pár kroků k metru Petřiny, tramvaji i kompletní občanské vybavenosti.',
+      'intro.p3': 'Ke komfortu patří balkon s výhledem do zeleně, parkování v podzemní garáži, klimatizace a dostatek úložného prostoru. Pár kroků k metru Petřiny, tramvaji i kompletní občanské vybavenosti.',
 
       'gallery.eyebrow': 'Galerie', 'gallery.title': 'Prohlídka interiéru',
       'gallery.lead': 'Klikněte na libovolnou fotografii pro zvětšení. Reprezentativní pokoje, denní světlo a poctivé materiály.',
@@ -114,7 +114,7 @@ window.I18N = {
       'intro.hl3': 'bedrooms + study', 'intro.hl4': 'bathroom + separate WC',
       'intro.p1': 'This 173 m² five-room apartment sits within the sought-after Areál Hvězda residence — a gated, private estate of greenery, calm and security right beside the Hvězda game reserve. The entire home is on a single level, making everyday family life effortless.',
       'intro.p2': "The layout offers a grand living room with dining area, a separate kitchen, three bedrooms, a study, a bathroom and a separate WC. The interior was built with quality, above-standard materials, and its character allows an easy transformation into contemporary living to suit a new owner's taste.",
-      'intro.p3': 'Comfort comes with a balcony overlooking greenery, parking in the underground garage, air-conditioning, a cellar and ample storage. A few steps from Petřiny metro, the tram and full amenities.',
+      'intro.p3': 'Comfort comes with a balcony overlooking greenery, parking in the underground garage, air-conditioning and ample storage. A few steps from Petřiny metro, the tram and full amenities.',
 
       'gallery.eyebrow': 'Gallery', 'gallery.title': 'Inside the residence',
       'gallery.lead': 'Click any photograph to enlarge. Gracious rooms, daylight and honest materials.',
@@ -194,7 +194,7 @@ window.I18N = {
       'intro.hl3': 'спальни + кабинет', 'intro.hl4': 'ванная комната + отдельный туалет',
       'intro.p1': 'Квартира 5+1 площадью 173 м² расположена в престижном жилом комплексе Areál Hvězda — на закрытой частной территории с зеленью, тишиной и безопасностью, непосредственно рядом с парком Гвезда. Вся квартира находится на одном уровне, что делает повседневную жизнь особенно комфортной для всей семьи.',
       'intro.p2': 'Планировка включает просторную гостиную со столовой зоной, отдельную кухню, три спальни, кабинет, ванную комнату и отдельный туалет. Интерьер выполнен с использованием качественных материалов высокого класса. Его характер позволяет как сохранить элегантную классическую атмосферу, так и легко адаптировать пространство под современный стиль нового владельца.',
-      'intro.p3': 'Квартира предлагает высокий уровень комфорта: балкон с видом на зелень, парковочное место в подземном гараже, кондиционирование, подвал и большое количество мест для хранения. В пешей доступности находятся станция метро «Петржины», трамвайные остановки и вся необходимая городская инфраструктура.',
+      'intro.p3': 'Квартира предлагает высокий уровень комфорта: балкон с видом на зелень, парковочное место в подземном гараже, кондиционирование и большое количество мест для хранения. В пешей доступности находятся станция метро «Петржины», трамвайные остановки и вся необходимая городская инфраструктура.',
 
       'gallery.eyebrow': 'Галерея', 'gallery.title': 'Осмотр интерьера',
       'gallery.lead': 'Нажмите на любую фотографию, чтобы увеличить. Просторные представительные комнаты, много дневного света и качественные материалы создают атмосферу спокойного городского жилья высокого уровня.',
@@ -274,7 +274,7 @@ window.I18N = {
       'intro.hl3': 'Schlafzimmer + Arbeitszimmer', 'intro.hl4': 'Bad + separates WC',
       'intro.p1': 'Die 5-Zimmer-Wohnung (5+1) mit 173 m² liegt in der beliebten Wohnanlage Areál Hvězda — einem geschlossenen, privaten Areal mit viel Grün, Ruhe und Sicherheit direkt oberhalb des Wildparks Hvězda. Die gesamte Wohnung befindet sich auf einer Ebene, was den Alltag der ganzen Familie besonders komfortabel macht.',
       'intro.p2': 'Der Grundriss bietet ein großzügiges Wohnzimmer mit Essbereich, eine separate Küche, drei Schlafzimmer, ein Arbeitszimmer, ein Badezimmer und ein separates WC. Der Innenausbau erfolgte mit hochwertigen Materialien und lässt sich problemlos in ein modernes Zuhause nach dem Geschmack des neuen Eigentümers umgestalten.',
-      'intro.p3': 'Zum Komfort gehören ein Balkon mit Blick ins Grüne, ein Stellplatz in der Tiefgarage, eine Klimaanlage, ein Keller und reichlich Stauraum. Nur wenige Schritte bis zur Metrostation Petřiny, zur Straßenbahn und zur kompletten Infrastruktur.',
+      'intro.p3': 'Zum Komfort gehören ein Balkon mit Blick ins Grüne, ein Stellplatz in der Tiefgarage, eine Klimaanlage und reichlich Stauraum. Nur wenige Schritte bis zur Metrostation Petřiny, zur Straßenbahn und zur kompletten Infrastruktur.',
 
       'gallery.eyebrow': 'Galerie', 'gallery.title': 'Ein Blick ins Innere',
       'gallery.lead': 'Klicken Sie auf ein beliebiges Foto zum Vergrößern. Repräsentative Räume, Tageslicht und solide Materialien.',
@@ -354,7 +354,7 @@ window.I18N = {
       'intro.hl3': 'спальні + кабінет', 'intro.hl4': 'ванна + окремий туалет',
       'intro.p1': 'Квартира 5+1 площею 173 м² розташована у престижному житловому комплексі «Areál Hvězda» — закритій приватній території із зеленню, тишею та безпекою просто над парком Гвезда. Уся квартира розташована на одному рівні, що робить щоденне життя всієї родини комфортним.',
       'intro.p2': "Планування включає простору вітальню зі їдальнею, окрему кухню, три спальні, кабінет, ванну кімнату та окремий туалет. Інтер'єр виконано з якісних матеріалів високого класу, а його характер дозволяє легко перетворити його на сучасне житло за смаком нового власника.",
-      'intro.p3': 'До комфорту додаються балкон із видом на зелень, паркування в підземному гаражі, кондиціювання, підвал та достатньо місця для зберігання. За кілька кроків — метро «Петржини», трамвай і повна інфраструктура.',
+      'intro.p3': 'До комфорту додаються балкон із видом на зелень, паркування в підземному гаражі, кондиціювання та достатньо місця для зберігання. За кілька кроків — метро «Петржини», трамвай і повна інфраструктура.',
 
       'gallery.eyebrow': 'Галерея', 'gallery.title': "Огляд інтер'єру",
       'gallery.lead': 'Натисніть на будь-яке фото, щоб збільшити. Презентабельні кімнати, денне світло та добротні матеріали.',

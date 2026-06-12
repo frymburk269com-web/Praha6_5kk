@@ -51,7 +51,7 @@
       </location>
 
       <headline>Spacious 5-room apartment (5+1), 173 m2 - Areal Hvezda, Prague 6</headline>
-      <description>A generous 173 m2 five-room apartment (Czech layout 5+1) on a single level within Areal Hvezda - a gated, private residence of greenery, calm and security beside the Hvezda game reserve in Prague 6 - Petriny. The home offers a grand living room with dining area, a separate kitchen, three bedrooms, a study, a bathroom and a separate WC, built with quality above-standard materials. Comfort includes a balcony overlooking greenery, a parking space in the underground garage, air-conditioning, a cellar and ample storage. A few steps from Petriny metro (line A), trams and full amenities. Energy performance class E. Presented exclusively by Sibo Estate.</description>
+      <description>A generous 173 m2 five-room apartment (Czech layout 5+1) on a single level within Areal Hvezda - a gated, private residence of greenery, calm and security beside the Hvezda game reserve in Prague 6 - Petriny. The home offers a grand living room with dining area, a separate kitchen, three bedrooms, a study, a bathroom and a separate WC, built with quality above-standard materials. Comfort includes a balcony overlooking greenery, one secure parking space in the underground garage, air-conditioning and ample storage. A few steps from Petriny metro (line A), trams and full amenities. Energy performance class E. Presented exclusively by Sibo Estate.</description>
 
       <real_estate_type>Apartment</real_estate_type>
       <bedrooms>3</bedrooms>
@@ -69,7 +69,7 @@
         <stables>no</stables>
         <vineyard>no</vineyard>
         <ocean_front>no</ocean_front>
-        <wine_cellar>yes</wine_cellar>
+        <wine_cellar>no</wine_cellar>
         <pool>no</pool>
         <helipad>no</helipad>
         <dock>no</dock>

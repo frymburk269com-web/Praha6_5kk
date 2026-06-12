@@ -96,8 +96,8 @@ facts = [
     ("Konstrukce", "Cihlová"),
     ("Stav", "Velmi dobrý"),
     ("Koupelna / WC", "1 + samostatné WC"),
-    ("Parkování", "Podzemní garáž"),
-    ("Sklep / Klimatizace", "Ano / Ano"),
+    ("Parkování", "1 místo v garáži"),
+    ("Klimatizace", "Ano"),
     ("Kuchyně", "Samostatná"),
     ("PENB", "E"),
 ]
